@@ -8,6 +8,6 @@ Welcome to the grupo-estrategico wiki!
   
 ***
 
-* [Sugestões para pautas futuras]
-* Links úteis
-* Notícias de interesse
+* [Sugestões para pautas futuras](https://github.com/fiscalize-me/grupo-estrategico/wiki/Sugest%C3%B5es-para-pautas-futuras)
+* [Links úteis](https://github.com/fiscalize-me/grupo-estrategico/wiki/Links-úteis)
+* [Notícias de interesse](https://github.com/fiscalize-me/grupo-estrategico/wiki/Notícias-de-interesse)
