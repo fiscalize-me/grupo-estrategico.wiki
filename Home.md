@@ -4,4 +4,4 @@ Welcome to the grupo-estrategico wiki!
 * [Visão](https://github.com/fiscalize-me/grupo-estrategico/wiki/Vis%C3%A3o)
 * [Valores](https://github.com/fiscalize-me/grupo-estrategico/wiki/Valores)
 * [Objetivo](https://github.com/fiscalize-me/grupo-estrategico/wiki/Objetivo)
-* Objeto de atuação
+* [Objeto de atuação](https://github.com/fiscalize-me/grupo-estrategico/wiki/Objeto-de-atua%C3%A7%C3%A3o)
