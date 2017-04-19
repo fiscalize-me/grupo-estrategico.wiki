@@ -1,6 +1,6 @@
 Welcome to the grupo-estrategico wiki!
 
-* [Mssão](https://github.com/fiscalize-me/grupo-estrategico/wiki/Miss%C3%A3o)
+* [Missão](https://github.com/fiscalize-me/grupo-estrategico/wiki/Miss%C3%A3o)
 * [Visão](https://github.com/fiscalize-me/grupo-estrategico/wiki/Vis%C3%A3o)
 * [Valores](https://github.com/fiscalize-me/grupo-estrategico/wiki/Valores)
 * [Objetivo](https://github.com/fiscalize-me/grupo-estrategico/wiki/Objetivo)
