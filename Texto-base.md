@@ -1,0 +1,1 @@
+Texto base elaborado pelo Grupo Estratégico do fiscalize.me para orientar a comunicação externa e alinhar a equipe
