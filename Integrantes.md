@@ -1,4 +1,4 @@
-1. Álvaro Lagos Code
+1. Álvaro Lagos
 2. Bruna Paese
 3. Dalmer Maffei
 4. Eduardo Freitas
